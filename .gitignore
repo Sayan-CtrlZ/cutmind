@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Media / Runtime artifacts
+backend/data/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+!frontend/public/demo/*.mp4
+!frontend/public/*.png
+!frontend/public/*.svg
+!docs/screenshots/*.png
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# Env
+.env
+.env.local
+backend/.env
+frontend/.env.local

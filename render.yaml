@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: cutmind-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_INDEXER_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_DIRECTOR_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_CRITIC_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_EMBEDDING_MODEL
+        value: gemini-embedding-2
+      - key: CUTMIND_AUTO_SIMULATE_IF_NO_KEY
+        value: "true"
+      - key: CUTMIND_CORS_ORIGINS
+        value: http://localhost:3000,http://127.0.0.1:3000

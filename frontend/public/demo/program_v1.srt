@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:02,256
+Most video editors force you to
+
+2
+00:00:02,256 --> 00:00:04,512
+scrub timelines for hours. CutMind thinks
+
+3
+00:00:04,512 --> 00:00:06,015
+like a human editor.
+
+4
+00:00:06,015 --> 00:00:08,618
+It indexes every shot, trims dead
+
+5
+00:00:08,618 --> 00:00:11,221
+air and retakes, and places matching
+
+6
+00:00:11,221 --> 00:00:12,088
+B-roll automatically.
+
+7
+00:00:12,088 --> 00:00:14,692
+Describe the story you want, inspect
+
+8
+00:00:14,692 --> 00:00:17,296
+every decision, and export cleanly in
+
+9
+00:00:17,296 --> 00:00:17,731
+seconds.

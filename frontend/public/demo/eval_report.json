@@ -1,0 +1,60 @@
+{
+  "eval_id": "eval_9121e758",
+  "mode": "simulated",
+  "overall_score": 100.0,
+  "duration_ms": 8266,
+  "scenarios": [
+    {
+      "name": "Multi-Take Retake Cleanup & Editorial Craft",
+      "score": 100.0,
+      "checks": {
+        "retake_and_dead_air_removed": true,
+        "strongest_hook_placed_first": true,
+        "zero_unmasked_jump_cuts": true,
+        "broll_coverage_above_18pct": true,
+        "jl_cut_transition_applied": true,
+        "captions_generated": true,
+        "critic_approved": true,
+        "ffmpeg_render_valid": true
+      },
+      "metrics": {
+        "raw_duration_s": 38.76,
+        "final_duration_s": 17.731,
+        "broll_coverage_pct": 29.3,
+        "unmasked_jump_cuts": 0,
+        "critic_score": 100,
+        "tool_calls": 10
+      }
+    },
+    {
+      "name": "Semantic Shot & B-Roll Retrieval (P@1)",
+      "score": 100.0,
+      "cases": [
+        {
+          "query": "multi-track timeline editing and playhead cutaways",
+          "expected": "02_broll_timeline_ui.mp4",
+          "predicted": "02_broll_timeline_ui.mp4",
+          "passed": true
+        },
+        {
+          "query": "eval metrics telemetry critic score export",
+          "expected": "03_broll_eval_telemetry.mp4",
+          "predicted": "03_broll_eval_telemetry.mp4",
+          "passed": true
+        },
+        {
+          "query": "stumbled opening take restart",
+          "expected": "01_founder_aroll_takes.mp4",
+          "predicted": "01_founder_aroll_takes.mp4",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Conversational 9:16 Vertical Reframe & Re-render",
+      "score": 100.0,
+      "output_resolution": "720x1280",
+      "passed": true
+    }
+  ]
+}

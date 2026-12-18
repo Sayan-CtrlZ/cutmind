@@ -1,0 +1,2196 @@
+{
+  "project": {
+    "id": "proj_sample_8c5899",
+    "name": "CutMind Launch Reel (Multi-Take Sample)",
+    "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+    "aspect_ratio": "16:9",
+    "target_duration_s": 16.0,
+    "created_at": "2026-12-18T18:31:12.996987+00:00",
+    "updated_at": "2026-12-18T18:31:16.889758+00:00"
+  },
+  "assets": [
+    {
+      "id": "proj_sample_8c5899_asset_01",
+      "project_id": "proj_sample_8c5899",
+      "filename": "01_founder_aroll_takes.mp4",
+      "file_path": "/demo/01_founder_aroll_takes.mp4",
+      "sha256": "8b1d5a5c012b2f40d6615ac82aaba2e0c76ba75bf514a59d686fafe33a132073",
+      "role_hint": "a_roll",
+      "duration_s": 27.82,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "has_audio": true,
+      "status": "indexed",
+      "thumbnail_path": "/demo/thumb_asset_1.jpg",
+      "created_at": "2026-12-18T18:31:13.337228+00:00",
+      "analysis": {
+        "indexing_mode": "simulated",
+        "embedding_model": "deterministic_hash",
+        "cache_hit": true,
+        "tokens": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "thought_tokens": 0
+        },
+        "silences": [
+          {
+            "start_s": 0.762,
+            "end_s": 1.152,
+            "duration_s": 0.39
+          },
+          {
+            "start_s": 1.3,
+            "end_s": 1.676,
+            "duration_s": 0.376
+          },
+          {
+            "start_s": 2.307,
+            "end_s": 3.134,
+            "duration_s": 0.828
+          },
+          {
+            "start_s": 4.119,
+            "end_s": 4.496,
+            "duration_s": 0.377
+          },
+          {
+            "start_s": 4.718,
+            "end_s": 5.151,
+            "duration_s": 0.433
+          },
+          {
+            "start_s": 5.519,
+            "end_s": 5.911,
+            "duration_s": 0.392
+          },
+          {
+            "start_s": 6.871,
+            "end_s": 9.535,
+            "duration_s": 2.664
+          },
+          {
+            "start_s": 12.387,
+            "end_s": 13.204,
+            "duration_s": 0.817
+          },
+          {
+            "start_s": 14.74,
+            "end_s": 15.799,
+            "duration_s": 1.059
+          },
+          {
+            "start_s": 16.939,
+            "end_s": 17.395,
+            "duration_s": 0.455
+          },
+          {
+            "start_s": 18.727,
+            "end_s": 19.119,
+            "duration_s": 0.392
+          },
+          {
+            "start_s": 21.057,
+            "end_s": 22.132,
+            "duration_s": 1.075
+          },
+          {
+            "start_s": 23.454,
+            "end_s": 23.853,
+            "duration_s": 0.399
+          },
+          {
+            "start_s": 25.003,
+            "end_s": 25.392,
+            "duration_s": 0.39
+          },
+          {
+            "start_s": 26.96,
+            "end_s": 27.82,
+            "duration_s": 0.86
+          }
+        ],
+        "visual_cuts": [],
+        "clip_analysis": {
+          "overall_role": "a_roll",
+          "overall_summary": "Founder studio recording with a stumbled Take 1, 1.8s dead-air silence, and three clean Take 2 narrative beats.",
+          "shots": [
+            {
+              "start_s": 0.0,
+              "end_s": 7.638,
+              "shot_type": "retake",
+              "summary": "Founder A-roll studio shot \u2014 TAKE 01 (STUMBLE): Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that.",
+              "transcript_text": "Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that.",
+              "energy": 4,
+              "is_retake": true,
+              "retake_group_id": "hook_take",
+              "tags": [
+                "take1",
+                "stumble",
+                "filler",
+                "retake",
+                "talking_head"
+              ]
+            },
+            {
+              "start_s": 7.638,
+              "end_s": 9.438,
+              "shot_type": "dead_air",
+              "summary": "Awkward silence pause between take 1 and take 2.",
+              "transcript_text": "",
+              "energy": 1,
+              "is_retake": false,
+              "retake_group_id": "",
+              "tags": [
+                "silence",
+                "dead_air",
+                "pause"
+              ]
+            },
+            {
+              "start_s": 9.438,
+              "end_s": 15.453,
+              "shot_type": "a_roll_talking_head",
+              "summary": "Founder A-roll studio shot \u2014 TAKE 02 (HOOK): Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+              "transcript_text": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+              "energy": 9,
+              "is_retake": false,
+              "retake_group_id": "hook_take",
+              "tags": [
+                "hook",
+                "problem",
+                "agentic_editor",
+                "talking_head"
+              ]
+            },
+            {
+              "start_s": 15.703,
+              "end_s": 21.776,
+              "shot_type": "a_roll_talking_head",
+              "summary": "Founder A-roll studio shot \u2014 CORE PIPELINE: It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+              "transcript_text": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+              "energy": 8,
+              "is_retake": false,
+              "retake_group_id": "",
+              "tags": [
+                "indexing",
+                "broll",
+                "dead_air",
+                "pipeline",
+                "talking_head"
+              ]
+            },
+            {
+              "start_s": 22.026,
+              "end_s": 27.669,
+              "shot_type": "a_roll_talking_head",
+              "summary": "Founder A-roll studio shot \u2014 PAYOFF & EXPORT: Describe the story you want, inspect every decision, and export cleanly in seconds.",
+              "transcript_text": "Describe the story you want, inspect every decision, and export cleanly in seconds.",
+              "energy": 9,
+              "is_retake": false,
+              "retake_group_id": "",
+              "tags": [
+                "cta",
+                "story",
+                "export",
+                "rationale",
+                "talking_head"
+              ]
+            }
+          ],
+          "best_hook_shot_index": 2,
+          "retake_notes": [
+            "Detected stumbled Take 1 + 1.8s dead air prior to clean Take 2 hook."
+          ]
+        }
+      },
+      "video_url": "/demo/01_founder_aroll_takes.mp4",
+      "thumbnail_url": "/demo/thumb_asset_1.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_02",
+      "project_id": "proj_sample_8c5899",
+      "filename": "02_broll_timeline_ui.mp4",
+      "file_path": "/demo/02_broll_timeline_ui.mp4",
+      "sha256": "50d682f527d41b951e656425f446f2890c1510ea47622caaab66954a1515e131",
+      "role_hint": "b_roll",
+      "duration_s": 5.47,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "has_audio": true,
+      "status": "indexed",
+      "thumbnail_path": "/demo/thumb_asset_2.jpg",
+      "created_at": "2026-12-18T18:31:15.094635+00:00",
+      "analysis": {
+        "indexing_mode": "simulated",
+        "embedding_model": "deterministic_hash",
+        "cache_hit": true,
+        "tokens": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "thought_tokens": 0
+        },
+        "silences": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.433,
+            "duration_s": 5.433
+          }
+        ],
+        "visual_cuts": [],
+        "clip_analysis": {
+          "overall_role": "b_roll",
+          "overall_summary": "Screen/UI B-roll showing multi-track V1/V2/A1/T1 timeline editing and playhead scrub.",
+          "shots": [
+            {
+              "start_s": 0.0,
+              "end_s": 5.47,
+              "shot_type": "b_roll_product",
+              "summary": "Animated multi-track timeline showing V1 A-roll, V2 B-roll cutaways, J/L-cut audio overlaps, and moving playhead.",
+              "transcript_text": "",
+              "energy": 8,
+              "is_retake": false,
+              "retake_group_id": "",
+              "tags": [
+                "timeline",
+                "broll",
+                "tracks",
+                "editing",
+                "j_cut",
+                "product_ui"
+              ]
+            }
+          ],
+          "best_hook_shot_index": null,
+          "retake_notes": []
+        }
+      },
+      "video_url": "/demo/02_broll_timeline_ui.mp4",
+      "thumbnail_url": "/demo/thumb_asset_2.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_03",
+      "project_id": "proj_sample_8c5899",
+      "filename": "03_broll_eval_telemetry.mp4",
+      "file_path": "/demo/03_broll_eval_telemetry.mp4",
+      "sha256": "3b4915ad95c72dc73c11be20607238b62d2c33688de5971c125397a17f8ac6cf",
+      "role_hint": "b_roll",
+      "duration_s": 5.47,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "has_audio": true,
+      "status": "indexed",
+      "thumbnail_path": "/demo/thumb_asset_3.jpg",
+      "created_at": "2026-12-18T18:31:16.068745+00:00",
+      "analysis": {
+        "indexing_mode": "simulated",
+        "embedding_model": "deterministic_hash",
+        "cache_hit": true,
+        "tokens": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "thought_tokens": 0
+        },
+        "silences": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.433,
+            "duration_s": 5.433
+          }
+        ],
+        "visual_cuts": [],
+        "clip_analysis": {
+          "overall_role": "b_roll",
+          "overall_summary": "Telemetry B-roll showing Dead-Air Recall, B-roll Semantic Alignment, and Critic Quality Score.",
+          "shots": [
+            {
+              "start_s": 0.0,
+              "end_s": 5.47,
+              "shot_type": "b_roll_metrics",
+              "summary": "Animated AI evaluation dashboard showing dead-air recall, B-roll semantic alignment, critic score, and export telemetry.",
+              "transcript_text": "",
+              "energy": 8,
+              "is_retake": false,
+              "retake_group_id": "",
+              "tags": [
+                "metrics",
+                "evals",
+                "critic",
+                "telemetry",
+                "export",
+                "analytics"
+              ]
+            }
+          ],
+          "best_hook_shot_index": null,
+          "retake_notes": []
+        }
+      },
+      "video_url": "/demo/03_broll_eval_telemetry.mp4",
+      "thumbnail_url": "/demo/thumb_asset_3.jpg"
+    }
+  ],
+  "shots": [
+    {
+      "id": "proj_sample_8c5899_asset_01_shot_01",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_01",
+      "start_s": 0.0,
+      "end_s": 7.638,
+      "shot_type": "retake",
+      "summary": "Founder A-roll studio shot \u2014 TAKE 01 (STUMBLE): Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that.",
+      "transcript_text": "Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that.",
+      "energy": 4,
+      "is_retake": true,
+      "retake_group_id": "hook_take",
+      "thumbnail_path": "/demo/thumb_shot_1.jpg",
+      "tags": [
+        "take1",
+        "stumble",
+        "filler",
+        "retake",
+        "talking_head"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_1.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_01_shot_02",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_01",
+      "start_s": 7.638,
+      "end_s": 9.438,
+      "shot_type": "dead_air",
+      "summary": "Awkward silence pause between take 1 and take 2.",
+      "transcript_text": "",
+      "energy": 1,
+      "is_retake": false,
+      "retake_group_id": "",
+      "thumbnail_path": "/demo/thumb_shot_2.jpg",
+      "tags": [
+        "silence",
+        "dead_air",
+        "pause"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_2.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_01_shot_03",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_01",
+      "start_s": 9.438,
+      "end_s": 15.453,
+      "shot_type": "a_roll_talking_head",
+      "summary": "Founder A-roll studio shot \u2014 TAKE 02 (HOOK): Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+      "transcript_text": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+      "energy": 9,
+      "is_retake": false,
+      "retake_group_id": "hook_take",
+      "thumbnail_path": "/demo/thumb_shot_3.jpg",
+      "tags": [
+        "hook",
+        "problem",
+        "agentic_editor",
+        "talking_head"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_3.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_01_shot_04",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_01",
+      "start_s": 15.703,
+      "end_s": 21.776,
+      "shot_type": "a_roll_talking_head",
+      "summary": "Founder A-roll studio shot \u2014 CORE PIPELINE: It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+      "transcript_text": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+      "energy": 8,
+      "is_retake": false,
+      "retake_group_id": "",
+      "thumbnail_path": "/demo/thumb_shot_4.jpg",
+      "tags": [
+        "indexing",
+        "broll",
+        "dead_air",
+        "pipeline",
+        "talking_head"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_4.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_01_shot_05",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_01",
+      "start_s": 22.026,
+      "end_s": 27.669,
+      "shot_type": "a_roll_talking_head",
+      "summary": "Founder A-roll studio shot \u2014 PAYOFF & EXPORT: Describe the story you want, inspect every decision, and export cleanly in seconds.",
+      "transcript_text": "Describe the story you want, inspect every decision, and export cleanly in seconds.",
+      "energy": 9,
+      "is_retake": false,
+      "retake_group_id": "",
+      "thumbnail_path": "/demo/thumb_shot_5.jpg",
+      "tags": [
+        "cta",
+        "story",
+        "export",
+        "rationale",
+        "talking_head"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_5.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_02_shot_01",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_02",
+      "start_s": 0.0,
+      "end_s": 5.47,
+      "shot_type": "b_roll_product",
+      "summary": "Animated multi-track timeline showing V1 A-roll, V2 B-roll cutaways, J/L-cut audio overlaps, and moving playhead.",
+      "transcript_text": "",
+      "energy": 8,
+      "is_retake": false,
+      "retake_group_id": "",
+      "thumbnail_path": "/demo/thumb_shot_6.jpg",
+      "tags": [
+        "timeline",
+        "broll",
+        "tracks",
+        "editing",
+        "j_cut",
+        "product_ui"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_6.jpg"
+    },
+    {
+      "id": "proj_sample_8c5899_asset_03_shot_01",
+      "project_id": "proj_sample_8c5899",
+      "asset_id": "proj_sample_8c5899_asset_03",
+      "start_s": 0.0,
+      "end_s": 5.47,
+      "shot_type": "b_roll_metrics",
+      "summary": "Animated AI evaluation dashboard showing dead-air recall, B-roll semantic alignment, critic score, and export telemetry.",
+      "transcript_text": "",
+      "energy": 8,
+      "is_retake": false,
+      "retake_group_id": "",
+      "thumbnail_path": "/demo/thumb_shot_7.jpg",
+      "tags": [
+        "metrics",
+        "evals",
+        "critic",
+        "telemetry",
+        "export",
+        "analytics"
+      ],
+      "thumbnail_url": "/demo/thumb_shot_7.jpg"
+    }
+  ],
+  "latest_run": {
+    "id": "run_b2d120a2f7",
+    "project_id": "proj_sample_8c5899",
+    "version": 1,
+    "mode": "simulated",
+    "brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+    "render_path": "/demo/program_v1.mp4",
+    "created_at": "2026-12-18T18:31:19.628268+00:00",
+    "timeline": {
+      "project_id": "proj_sample_8c5899",
+      "title": "CutMind Launch Reel (Multi-Take Sample)",
+      "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+      "aspect_ratio": "16:9",
+      "target_duration_s": 16.0,
+      "fps": 30.0,
+      "v1_clips": [
+        {
+          "id": "v1_001",
+          "track": "V1",
+          "asset_id": "proj_sample_8c5899_asset_01",
+          "asset_filename": "01_founder_aroll_takes.mp4",
+          "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+          "source_in_s": 9.438,
+          "source_out_s": 15.453,
+          "timeline_start_s": 0.0,
+          "duration_s": 6.015,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.0,
+          "audio_trail_s": 0.0,
+          "transition_in": "cut",
+          "label": "Hook",
+          "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+          "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor."
+        },
+        {
+          "id": "v1_002",
+          "track": "V1",
+          "asset_id": "proj_sample_8c5899_asset_01",
+          "asset_filename": "01_founder_aroll_takes.mp4",
+          "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+          "source_in_s": 15.703,
+          "source_out_s": 21.776,
+          "timeline_start_s": 6.015,
+          "duration_s": 6.073,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.35,
+          "audio_trail_s": 0.0,
+          "transition_in": "j_cut",
+          "label": "Beat 2",
+          "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s). | J/L-cut: Lead dialogue 0.35s ahead of picture cut for broadcast smoothness.",
+          "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically."
+        },
+        {
+          "id": "v1_003",
+          "track": "V1",
+          "asset_id": "proj_sample_8c5899_asset_01",
+          "asset_filename": "01_founder_aroll_takes.mp4",
+          "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+          "source_in_s": 22.026,
+          "source_out_s": 27.669,
+          "timeline_start_s": 12.088,
+          "duration_s": 5.643,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.0,
+          "audio_trail_s": 0.0,
+          "transition_in": "cut",
+          "label": "Payoff & CTA",
+          "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+          "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds."
+        }
+      ],
+      "v2_clips": [
+        {
+          "id": "v2_004",
+          "track": "V2",
+          "asset_id": "proj_sample_8c5899_asset_03",
+          "asset_filename": "03_broll_eval_telemetry.mp4",
+          "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+          "source_in_s": 0.0,
+          "source_out_s": 2.6,
+          "timeline_start_s": 5.67,
+          "duration_s": 2.6,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.0,
+          "audio_trail_s": 0.0,
+          "transition_in": "cut",
+          "label": "B-Roll: metrics",
+          "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath.",
+          "transcript_excerpt": ""
+        },
+        {
+          "id": "v2_005",
+          "track": "V2",
+          "asset_id": "proj_sample_8c5899_asset_02",
+          "asset_filename": "02_broll_timeline_ui.mp4",
+          "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+          "source_in_s": 0.0,
+          "source_out_s": 2.6,
+          "timeline_start_s": 11.74,
+          "duration_s": 2.6,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.0,
+          "audio_trail_s": 0.0,
+          "transition_in": "cut",
+          "label": "B-Roll: timeline",
+          "rationale": "Semantic match (score=0.0064) covering A-roll jump cut at t=12.09s while dialogue flows underneath.",
+          "transcript_excerpt": ""
+        }
+      ],
+      "captions": [
+        {
+          "id": "cap_1_1",
+          "start_s": 0.0,
+          "end_s": 2.256,
+          "text": "Most video editors force you to",
+          "emphasis_words": [
+            "editors"
+          ]
+        },
+        {
+          "id": "cap_1_2",
+          "start_s": 2.256,
+          "end_s": 4.512,
+          "text": "scrub timelines for hours. CutMind thinks",
+          "emphasis_words": [
+            "timelines",
+            "CutMind"
+          ]
+        },
+        {
+          "id": "cap_1_3",
+          "start_s": 4.512,
+          "end_s": 6.015,
+          "text": "like a human editor.",
+          "emphasis_words": [
+            "editor"
+          ]
+        },
+        {
+          "id": "cap_2_1",
+          "start_s": 6.015,
+          "end_s": 8.618,
+          "text": "It indexes every shot, trims dead",
+          "emphasis_words": [
+            "indexes"
+          ]
+        },
+        {
+          "id": "cap_2_2",
+          "start_s": 8.618,
+          "end_s": 11.221,
+          "text": "air and retakes, and places matching",
+          "emphasis_words": [
+            "retakes",
+            "places"
+          ]
+        },
+        {
+          "id": "cap_2_3",
+          "start_s": 11.221,
+          "end_s": 12.088,
+          "text": "B-roll automatically.",
+          "emphasis_words": [
+            "B-roll",
+            "automatically"
+          ]
+        },
+        {
+          "id": "cap_3_1",
+          "start_s": 12.088,
+          "end_s": 14.692,
+          "text": "Describe the story you want, inspect",
+          "emphasis_words": [
+            "Describe",
+            "inspect"
+          ]
+        },
+        {
+          "id": "cap_3_2",
+          "start_s": 14.692,
+          "end_s": 17.296,
+          "text": "every decision, and export cleanly in",
+          "emphasis_words": [
+            "decision",
+            "export"
+          ]
+        },
+        {
+          "id": "cap_3_3",
+          "start_s": 17.296,
+          "end_s": 17.731,
+          "text": "seconds.",
+          "emphasis_words": [
+            "seconds"
+          ]
+        }
+      ],
+      "editorial_notes": [
+        "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+      ]
+    },
+    "diagnostics": {
+      "total_duration_s": 17.731,
+      "raw_duration_s": 38.76,
+      "compression_ratio": 2.19,
+      "v1_clip_count": 3,
+      "v2_broll_count": 2,
+      "broll_coverage_pct": 29.3,
+      "jump_cut_count": 2,
+      "unmasked_jump_cuts": 0,
+      "jl_cut_count": 1,
+      "punch_in_count": 0,
+      "caption_coverage_pct": 100.0,
+      "estimated_wpm": 145.5,
+      "is_valid": true,
+      "warnings": [],
+      "errors": []
+    },
+    "critic": {
+      "score": 100,
+      "approved": true,
+      "strengths": [
+        "All same-angle A-roll jump cuts are cleanly masked via B-roll or framing punch-in.",
+        "Dynamic visual pacing with 2 B-roll cutaway(s) (29.3% coverage).",
+        "Applied 1 J/L-cut audio lead/trail transition(s).",
+        "Runtime (17.7s) tightly matches creative target (16.0s).",
+        "Synced captions cover 100.0% of dialogue."
+      ],
+      "issues": [],
+      "summary": "Editorial craft audit scored 100/100: 3 A-roll clips, 2 B-roll cutaways (29.3% coverage), 1 J/L-cut(s), 0 unmasked jump cut(s)."
+    },
+    "telemetry": {
+      "mode": "simulated",
+      "director_model": "simulated-director-v1",
+      "critic_model": "deterministic-critic-v1",
+      "embedding_model": "deterministic-hash",
+      "latency_ms": 2750,
+      "tool_calls": 10,
+      "refinement_ran": false,
+      "snapshots_count": 5,
+      "storyboard_path": "/demo/storyboard.jpg",
+      "filter_complex": "[0:v]trim=start=9.438:end=15.453,setpts=PTS-STARTPTS,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1,format=yuv420p[v1_0];[0:a]atrim=start=9.438:end=15.453,asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:st=0:d=0.030,afade=t=out:st=5.975:d=0.040[a1_0];[0:v]trim=start=15.703:end=21.776,setpts=PTS-STARTPTS,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1,format=yuv420p[v1_1];[0:a]atrim=start=15.353:end=21.776,asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:st=0:d=0.180,afade=t=out:st=6.383:d=0.040,adelay=5665|5665[a1_1];[0:v]trim=start=22.026:end=27.669,setpts=PTS-STARTPTS,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1,format=yuv420p[v1_2];[0:a]atrim=start=22.026:end=27.669,asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:st=0:d=0.030,afade=t=out:st=5.603:d=0.040,adelay=12088|12088[a1_2];[v1_0][v1_1][v1_2]concat=n=3:v=1:a=0[v_base];[1:v]trim=start=0.000:end=2.600,setpts=PTS-STARTPTS+5.670/TB,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1,format=yuv420p[v2_0];[v_base][v2_0]overlay=0:0:enable='between(t,5.670,8.270)':eof_action=pass[v_ov_0];[2:v]trim=start=0.000:end=2.600,setpts=PTS-STARTPTS+11.740/TB,scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=30,setsar=1,format=yuv420p[v2_1];[v_ov_0][v2_1]overlay=0:0:enable='between(t,11.740,14.340)':eof_action=pass[v_ov_1];[v_ov_1]subtitles=run_b2d120a2f7_draft.srt:force_style='FontName=DejaVu Sans,FontSize=18,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H90000000,BorderStyle=3,Outline=1,Shadow=0,MarginV=30'[v_final];[a1_0][a1_1][a1_2]amix=inputs=3:duration=longest:normalize=0,atrim=0:17.731,alimiter=limit=0.95[a_final]",
+      "tokens": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "thought_tokens": 0
+      },
+      "director_summary": "Assembled 3 A-roll beats (17.73s), 2 semantic B-roll cutaways, J-cut transition, and synced captions."
+    },
+    "render_url": "/demo/program_v1.mp4",
+    "storyboard_url": "/demo/storyboard.jpg",
+    "srt_url": "/demo/program_v1.srt",
+    "trace_events": [
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 0,
+        "step_type": "phase",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "phase": "director_planning",
+        "mode": "simulated",
+        "brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 1,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Surveying indexed shots, energy ratings, and silence gaps across all project assets."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 2,
+        "step_type": "tool_call",
+        "tool_name": "inspect_project_footage",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {}
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 3,
+        "step_type": "tool_result",
+        "tool_name": "inspect_project_footage",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "result": {
+          "project_id": "proj_sample_8c5899",
+          "target_duration_s": 16.0,
+          "aspect_ratio": "16:9",
+          "assets": [
+            {
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "filename": "01_founder_aroll_takes.mp4",
+              "duration_s": 27.82,
+              "role_hint": "a_roll",
+              "overall_summary": "Founder studio recording with a stumbled Take 1, 1.8s dead-air silence, and three clean Take 2 narrative beats.",
+              "silences": [
+                {
+                  "start_s": 0.762,
+                  "end_s": 1.152,
+                  "duration_s": 0.39
+                },
+                {
+                  "start_s": 1.3,
+                  "end_s": 1.676,
+                  "duration_s": 0.376
+                },
+                {
+                  "start_s": 2.307,
+                  "end_s": 3.134,
+                  "duration_s": 0.828
+                },
+                {
+                  "start_s": 4.119,
+                  "end_s": 4.496,
+                  "duration_s": 0.377
+                },
+                {
+                  "start_s": 4.718,
+                  "end_s": 5.151,
+                  "duration_s": 0.433
+                },
+                {
+                  "start_s": 5.519,
+                  "end_s": 5.911,
+                  "duration_s": 0.392
+                },
+                {
+                  "start_s": 6.871,
+                  "end_s": 9.535,
+                  "duration_s": 2.664
+                },
+                {
+                  "start_s": 12.387,
+                  "end_s": 13.204,
+                  "duration_s": 0.817
+                },
+                {
+                  "start_s": 14.74,
+                  "end_s": 15.799,
+                  "duration_s": 1.059
+                },
+                {
+                  "start_s": 16.939,
+                  "end_s": 17.395,
+                  "duration_s": 0.455
+                },
+                {
+                  "start_s": 18.727,
+                  "end_s": 19.119,
+                  "duration_s": 0.392
+                },
+                {
+                  "start_s": 21.057,
+                  "end_s": 22.132,
+                  "duration_s": 1.075
+                },
+                {
+                  "start_s": 23.454,
+                  "end_s": 23.853,
+                  "duration_s": 0.399
+                },
+                {
+                  "start_s": 25.003,
+                  "end_s": 25.392,
+                  "duration_s": 0.39
+                },
+                {
+                  "start_s": 26.96,
+                  "end_s": 27.82,
+                  "duration_s": 0.86
+                }
+              ],
+              "shots": [
+                {
+                  "shot_id": "proj_sample_8c5899_asset_01_shot_01",
+                  "start_s": 0.0,
+                  "end_s": 7.638,
+                  "duration_s": 7.64,
+                  "shot_type": "retake",
+                  "energy": 4,
+                  "is_retake": true,
+                  "retake_group_id": "hook_take",
+                  "summary": "Founder A-roll studio shot \u2014 TAKE 01 (STUMBLE): Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that.",
+                  "transcript_text": "Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that.",
+                  "tags": [
+                    "take1",
+                    "stumble",
+                    "filler",
+                    "retake",
+                    "talking_head"
+                  ]
+                },
+                {
+                  "shot_id": "proj_sample_8c5899_asset_01_shot_02",
+                  "start_s": 7.638,
+                  "end_s": 9.438,
+                  "duration_s": 1.8,
+                  "shot_type": "dead_air",
+                  "energy": 1,
+                  "is_retake": false,
+                  "retake_group_id": "",
+                  "summary": "Awkward silence pause between take 1 and take 2.",
+                  "transcript_text": "",
+                  "tags": [
+                    "silence",
+                    "dead_air",
+                    "pause"
+                  ]
+                },
+                {
+                  "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+                  "start_s": 9.438,
+                  "end_s": 15.453,
+                  "duration_s": 6.01,
+                  "shot_type": "a_roll_talking_head",
+                  "energy": 9,
+                  "is_retake": false,
+                  "retake_group_id": "hook_take",
+                  "summary": "Founder A-roll studio shot \u2014 TAKE 02 (HOOK): Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+                  "transcript_text": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+                  "tags": [
+                    "hook",
+                    "problem",
+                    "agentic_editor",
+                    "talking_head"
+                  ]
+                },
+                {
+                  "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+                  "start_s": 15.703,
+                  "end_s": 21.776,
+                  "duration_s": 6.07,
+                  "shot_type": "a_roll_talking_head",
+                  "energy": 8,
+                  "is_retake": false,
+                  "retake_group_id": "",
+                  "summary": "Founder A-roll studio shot \u2014 CORE PIPELINE: It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+                  "transcript_text": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+                  "tags": [
+                    "indexing",
+                    "broll",
+                    "dead_air",
+                    "pipeline",
+                    "talking_head"
+                  ]
+                },
+                {
+                  "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+                  "start_s": 22.026,
+                  "end_s": 27.669,
+                  "duration_s": 5.64,
+                  "shot_type": "a_roll_talking_head",
+                  "energy": 9,
+                  "is_retake": false,
+                  "retake_group_id": "",
+                  "summary": "Founder A-roll studio shot \u2014 PAYOFF & EXPORT: Describe the story you want, inspect every decision, and export cleanly in seconds.",
+                  "transcript_text": "Describe the story you want, inspect every decision, and export cleanly in seconds.",
+                  "tags": [
+                    "cta",
+                    "story",
+                    "export",
+                    "rationale",
+                    "talking_head"
+                  ]
+                }
+              ]
+            },
+            {
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "filename": "02_broll_timeline_ui.mp4",
+              "duration_s": 5.47,
+              "role_hint": "b_roll",
+              "overall_summary": "Screen/UI B-roll showing multi-track V1/V2/A1/T1 timeline editing and playhead scrub.",
+              "silences": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 5.433,
+                  "duration_s": 5.433
+                }
+              ],
+              "shots": [
+                {
+                  "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+                  "start_s": 0.0,
+                  "end_s": 5.47,
+                  "duration_s": 5.47,
+                  "shot_type": "b_roll_product",
+                  "energy": 8,
+                  "is_retake": false,
+                  "retake_group_id": "",
+                  "summary": "Animated multi-track timeline showing V1 A-roll, V2 B-roll cutaways, J/L-cut audio overlaps, and moving playhead.",
+                  "transcript_text": "",
+                  "tags": [
+                    "timeline",
+                    "broll",
+                    "tracks",
+                    "editing",
+                    "j_cut",
+                    "product_ui"
+                  ]
+                }
+              ]
+            },
+            {
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "filename": "03_broll_eval_telemetry.mp4",
+              "duration_s": 5.47,
+              "role_hint": "b_roll",
+              "overall_summary": "Telemetry B-roll showing Dead-Air Recall, B-roll Semantic Alignment, and Critic Quality Score.",
+              "silences": [
+                {
+                  "start_s": 0.0,
+                  "end_s": 5.433,
+                  "duration_s": 5.433
+                }
+              ],
+              "shots": [
+                {
+                  "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+                  "start_s": 0.0,
+                  "end_s": 5.47,
+                  "duration_s": 5.47,
+                  "shot_type": "b_roll_metrics",
+                  "energy": 8,
+                  "is_retake": false,
+                  "retake_group_id": "",
+                  "summary": "Animated AI evaluation dashboard showing dead-air recall, B-roll semantic alignment, critic score, and export telemetry.",
+                  "transcript_text": "",
+                  "tags": [
+                    "metrics",
+                    "evals",
+                    "critic",
+                    "telemetry",
+                    "export",
+                    "analytics"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 4,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Identifying stumbled takes and acoustic dead-air intervals to strip from the story spine."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 5,
+        "step_type": "tool_call",
+        "tool_name": "detect_retakes_and_fillers",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {}
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 6,
+        "step_type": "tool_result",
+        "tool_name": "detect_retakes_and_fillers",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "result": {
+          "flagged_segments": [
+            {
+              "shot_id": "proj_sample_8c5899_asset_01_shot_01",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "start_s": 0.0,
+              "end_s": 7.638,
+              "reason": "retake/stumble",
+              "retake_group_id": "hook_take",
+              "transcript_text": "Hey everyone, uh, welcome back. Today I want to show... wait, sorry, let me restart that."
+            },
+            {
+              "shot_id": "proj_sample_8c5899_asset_01_shot_02",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "start_s": 7.638,
+              "end_s": 9.438,
+              "reason": "dead_air_silence",
+              "retake_group_id": "",
+              "transcript_text": ""
+            }
+          ],
+          "count": 2
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 7,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Building V1 A-roll spine with 3 clean beats excluding retakes and dead air."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 8,
+        "step_type": "tool_call",
+        "tool_name": "build_narrative_rough_cut",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {
+          "segments": [
+            {
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "label": "Hook",
+              "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor.",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s)."
+            },
+            {
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "label": "Beat 2",
+              "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+              "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s)."
+            },
+            {
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "label": "Payoff & CTA",
+              "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds.",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s)."
+            }
+          ],
+          "editorial_note": "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 9,
+        "step_type": "timeline_update",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "timeline": {
+          "project_id": "proj_sample_8c5899",
+          "title": "CutMind Launch Reel (Multi-Take Sample)",
+          "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+          "aspect_ratio": "16:9",
+          "target_duration_s": 16.0,
+          "fps": 30.0,
+          "v1_clips": [
+            {
+              "id": "v1_001",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "timeline_start_s": 0.0,
+              "duration_s": 6.015,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Hook",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor."
+            },
+            {
+              "id": "v1_002",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "timeline_start_s": 6.015,
+              "duration_s": 6.073,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Beat 2",
+              "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically."
+            },
+            {
+              "id": "v1_003",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "timeline_start_s": 12.088,
+              "duration_s": 5.643,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Payoff & CTA",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds."
+            }
+          ],
+          "v2_clips": [],
+          "captions": [],
+          "editorial_notes": [
+            "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 10,
+        "step_type": "tool_result",
+        "tool_name": "build_narrative_rough_cut",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "result": {
+          "v1_clip_ids": [
+            "v1_001",
+            "v1_002",
+            "v1_003"
+          ],
+          "total_duration_s": 17.731
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 11,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Searching B-roll semantically aligned with V1 beat 'Beat 2': 'It indexes every shot, trims dead air and retakes, and place'"
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 12,
+        "step_type": "tool_call",
+        "tool_name": "search_shots_semantic",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {
+          "query": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+          "role_filter": "b_roll",
+          "top_k": 3
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 13,
+        "step_type": "tool_result",
+        "tool_name": "search_shots_semantic",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "result": {
+          "query": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically.",
+          "results": [
+            {
+              "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "start_s": 0.0,
+              "end_s": 5.47,
+              "duration_s": 5.47,
+              "shot_type": "b_roll_metrics",
+              "summary": "Animated AI evaluation dashboard showing dead-air recall, B-roll semantic alignment, critic score, and export telemetry.",
+              "tags": [
+                "metrics",
+                "evals",
+                "critic",
+                "telemetry",
+                "export",
+                "analytics"
+              ],
+              "similarity_score": 0.5486
+            },
+            {
+              "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "start_s": 0.0,
+              "end_s": 5.47,
+              "duration_s": 5.47,
+              "shot_type": "b_roll_product",
+              "summary": "Animated multi-track timeline showing V1 A-roll, V2 B-roll cutaways, J/L-cut audio overlaps, and moving playhead.",
+              "tags": [
+                "timeline",
+                "broll",
+                "tracks",
+                "editing",
+                "j_cut",
+                "product_ui"
+              ],
+              "similarity_score": 0.2406
+            }
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 14,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Placing B-roll cutaway across jump cut at t=6.01s (similarity=0.5486)."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 15,
+        "step_type": "tool_call",
+        "tool_name": "insert_broll_cutaway",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {
+          "timeline_start_s": 5.67,
+          "asset_id": "proj_sample_8c5899_asset_03",
+          "source_in_s": 0.0,
+          "source_out_s": 2.6,
+          "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+          "label": "B-Roll: metrics",
+          "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath."
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 16,
+        "step_type": "timeline_update",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "timeline": {
+          "project_id": "proj_sample_8c5899",
+          "title": "CutMind Launch Reel (Multi-Take Sample)",
+          "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+          "aspect_ratio": "16:9",
+          "target_duration_s": 16.0,
+          "fps": 30.0,
+          "v1_clips": [
+            {
+              "id": "v1_001",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "timeline_start_s": 0.0,
+              "duration_s": 6.015,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Hook",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor."
+            },
+            {
+              "id": "v1_002",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "timeline_start_s": 6.015,
+              "duration_s": 6.073,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Beat 2",
+              "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically."
+            },
+            {
+              "id": "v1_003",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "timeline_start_s": 12.088,
+              "duration_s": 5.643,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Payoff & CTA",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds."
+            }
+          ],
+          "v2_clips": [
+            {
+              "id": "v2_004",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "asset_filename": "03_broll_eval_telemetry.mp4",
+              "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 5.67,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: metrics",
+              "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            }
+          ],
+          "captions": [],
+          "editorial_notes": [
+            "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 17,
+        "step_type": "tool_result",
+        "tool_name": "insert_broll_cutaway",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "result": {
+          "id": "v2_004",
+          "track": "V2",
+          "asset_id": "proj_sample_8c5899_asset_03",
+          "asset_filename": "03_broll_eval_telemetry.mp4",
+          "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+          "source_in_s": 0.0,
+          "source_out_s": 2.6,
+          "timeline_start_s": 5.67,
+          "duration_s": 2.6,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.0,
+          "audio_trail_s": 0.0,
+          "transition_in": "cut",
+          "label": "B-Roll: metrics",
+          "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath.",
+          "transcript_excerpt": ""
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 18,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Searching B-roll semantically aligned with V1 beat 'Payoff & CTA': 'Describe the story you want, inspect every decision, and exp'"
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 19,
+        "step_type": "tool_call",
+        "tool_name": "search_shots_semantic",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {
+          "query": "Describe the story you want, inspect every decision, and export cleanly in seconds.",
+          "role_filter": "b_roll",
+          "top_k": 3
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 20,
+        "step_type": "tool_result",
+        "tool_name": "search_shots_semantic",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "result": {
+          "query": "Describe the story you want, inspect every decision, and export cleanly in seconds.",
+          "results": [
+            {
+              "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "start_s": 0.0,
+              "end_s": 5.47,
+              "duration_s": 5.47,
+              "shot_type": "b_roll_metrics",
+              "summary": "Animated AI evaluation dashboard showing dead-air recall, B-roll semantic alignment, critic score, and export telemetry.",
+              "tags": [
+                "metrics",
+                "evals",
+                "critic",
+                "telemetry",
+                "export",
+                "analytics"
+              ],
+              "similarity_score": 0.6265
+            },
+            {
+              "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "start_s": 0.0,
+              "end_s": 5.47,
+              "duration_s": 5.47,
+              "shot_type": "b_roll_product",
+              "summary": "Animated multi-track timeline showing V1 A-roll, V2 B-roll cutaways, J/L-cut audio overlaps, and moving playhead.",
+              "tags": [
+                "timeline",
+                "broll",
+                "tracks",
+                "editing",
+                "j_cut",
+                "product_ui"
+              ],
+              "similarity_score": 0.0064
+            }
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 21,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "text": "Placing B-roll cutaway across jump cut at t=12.09s (similarity=0.0064)."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 22,
+        "step_type": "tool_call",
+        "tool_name": "insert_broll_cutaway",
+        "timestamp": "2026-12-18T18:31:16.898722+00:00",
+        "args": {
+          "timeline_start_s": 11.74,
+          "asset_id": "proj_sample_8c5899_asset_02",
+          "source_in_s": 0.0,
+          "source_out_s": 2.6,
+          "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+          "label": "B-Roll: timeline",
+          "rationale": "Semantic match (score=0.0064) covering A-roll jump cut at t=12.09s while dialogue flows underneath."
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 23,
+        "step_type": "timeline_update",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "timeline": {
+          "project_id": "proj_sample_8c5899",
+          "title": "CutMind Launch Reel (Multi-Take Sample)",
+          "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+          "aspect_ratio": "16:9",
+          "target_duration_s": 16.0,
+          "fps": 30.0,
+          "v1_clips": [
+            {
+              "id": "v1_001",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "timeline_start_s": 0.0,
+              "duration_s": 6.015,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Hook",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor."
+            },
+            {
+              "id": "v1_002",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "timeline_start_s": 6.015,
+              "duration_s": 6.073,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Beat 2",
+              "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically."
+            },
+            {
+              "id": "v1_003",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "timeline_start_s": 12.088,
+              "duration_s": 5.643,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Payoff & CTA",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds."
+            }
+          ],
+          "v2_clips": [
+            {
+              "id": "v2_004",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "asset_filename": "03_broll_eval_telemetry.mp4",
+              "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 5.67,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: metrics",
+              "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            },
+            {
+              "id": "v2_005",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "asset_filename": "02_broll_timeline_ui.mp4",
+              "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 11.74,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: timeline",
+              "rationale": "Semantic match (score=0.0064) covering A-roll jump cut at t=12.09s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            }
+          ],
+          "captions": [],
+          "editorial_notes": [
+            "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 24,
+        "step_type": "tool_result",
+        "tool_name": "insert_broll_cutaway",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "result": {
+          "id": "v2_005",
+          "track": "V2",
+          "asset_id": "proj_sample_8c5899_asset_02",
+          "asset_filename": "02_broll_timeline_ui.mp4",
+          "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+          "source_in_s": 0.0,
+          "source_out_s": 2.6,
+          "timeline_start_s": 11.74,
+          "duration_s": 2.6,
+          "playback_rate": 1.0,
+          "zoom_punch": 1.0,
+          "audio_lead_s": 0.0,
+          "audio_trail_s": 0.0,
+          "transition_in": "cut",
+          "label": "B-Roll: timeline",
+          "rationale": "Semantic match (score=0.0064) covering A-roll jump cut at t=12.09s while dialogue flows underneath.",
+          "transcript_excerpt": ""
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 25,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "text": "Applying a 0.35s J-cut on the second A-roll beat to soften transition rhythm."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 26,
+        "step_type": "tool_call",
+        "tool_name": "apply_jl_cut",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "args": {
+          "clip_id": "v1_002",
+          "audio_lead_s": 0.35,
+          "audio_trail_s": 0.0,
+          "rationale": "Lead dialogue 0.35s ahead of picture cut for broadcast smoothness."
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 27,
+        "step_type": "timeline_update",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "timeline": {
+          "project_id": "proj_sample_8c5899",
+          "title": "CutMind Launch Reel (Multi-Take Sample)",
+          "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+          "aspect_ratio": "16:9",
+          "target_duration_s": 16.0,
+          "fps": 30.0,
+          "v1_clips": [
+            {
+              "id": "v1_001",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "timeline_start_s": 0.0,
+              "duration_s": 6.015,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Hook",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor."
+            },
+            {
+              "id": "v1_002",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "timeline_start_s": 6.015,
+              "duration_s": 6.073,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.35,
+              "audio_trail_s": 0.0,
+              "transition_in": "j_cut",
+              "label": "Beat 2",
+              "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s). | J/L-cut: Lead dialogue 0.35s ahead of picture cut for broadcast smoothness.",
+              "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically."
+            },
+            {
+              "id": "v1_003",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "timeline_start_s": 12.088,
+              "duration_s": 5.643,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Payoff & CTA",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds."
+            }
+          ],
+          "v2_clips": [
+            {
+              "id": "v2_004",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "asset_filename": "03_broll_eval_telemetry.mp4",
+              "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 5.67,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: metrics",
+              "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            },
+            {
+              "id": "v2_005",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "asset_filename": "02_broll_timeline_ui.mp4",
+              "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 11.74,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: timeline",
+              "rationale": "Semantic match (score=0.0064) covering A-roll jump cut at t=12.09s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            }
+          ],
+          "captions": [],
+          "editorial_notes": [
+            "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 28,
+        "step_type": "tool_result",
+        "tool_name": "apply_jl_cut",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "result": {
+          "clip_id": "v1_002",
+          "audio_lead_s": 0.35,
+          "audio_trail_s": 0.0,
+          "transition_in": "j_cut"
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 29,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "text": "Syncing T1 kinetic captions to V1 spoken beats."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 30,
+        "step_type": "tool_call",
+        "tool_name": "generate_synced_captions",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "args": {
+          "style": "kinetic"
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 31,
+        "step_type": "timeline_update",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "timeline": {
+          "project_id": "proj_sample_8c5899",
+          "title": "CutMind Launch Reel (Multi-Take Sample)",
+          "creative_brief": "Create a punchy 14s founder product launch cut: cut the stumbled Take 1 and 1.8s dead air, open strong on the Take 2 hook, cover jump cuts with matching B-roll cutaways from the timeline and metrics clips, add smooth J-cuts across A-roll transitions, and sync captions.",
+          "aspect_ratio": "16:9",
+          "target_duration_s": 16.0,
+          "fps": 30.0,
+          "v1_clips": [
+            {
+              "id": "v1_001",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_03",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "timeline_start_s": 0.0,
+              "duration_s": 6.015,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Hook",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Most video editors force you to scrub timelines for hours. CutMind thinks like a human editor."
+            },
+            {
+              "id": "v1_002",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_04",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "timeline_start_s": 6.015,
+              "duration_s": 6.073,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.35,
+              "audio_trail_s": 0.0,
+              "transition_in": "j_cut",
+              "label": "Beat 2",
+              "rationale": "Selected clean high-energy shot (energy=8/10); excluded 2 retake/dead-air segment(s). | J/L-cut: Lead dialogue 0.35s ahead of picture cut for broadcast smoothness.",
+              "transcript_excerpt": "It indexes every shot, trims dead air and retakes, and places matching B-roll automatically."
+            },
+            {
+              "id": "v1_003",
+              "track": "V1",
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "asset_filename": "01_founder_aroll_takes.mp4",
+              "shot_id": "proj_sample_8c5899_asset_01_shot_05",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "timeline_start_s": 12.088,
+              "duration_s": 5.643,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "Payoff & CTA",
+              "rationale": "Selected clean high-energy shot (energy=9/10); excluded 2 retake/dead-air segment(s).",
+              "transcript_excerpt": "Describe the story you want, inspect every decision, and export cleanly in seconds."
+            }
+          ],
+          "v2_clips": [
+            {
+              "id": "v2_004",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "asset_filename": "03_broll_eval_telemetry.mp4",
+              "shot_id": "proj_sample_8c5899_asset_03_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 5.67,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: metrics",
+              "rationale": "Semantic match (score=0.5486) covering A-roll jump cut at t=6.01s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            },
+            {
+              "id": "v2_005",
+              "track": "V2",
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "asset_filename": "02_broll_timeline_ui.mp4",
+              "shot_id": "proj_sample_8c5899_asset_02_shot_01",
+              "source_in_s": 0.0,
+              "source_out_s": 2.6,
+              "timeline_start_s": 11.74,
+              "duration_s": 2.6,
+              "playback_rate": 1.0,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "transition_in": "cut",
+              "label": "B-Roll: timeline",
+              "rationale": "Semantic match (score=0.0064) covering A-roll jump cut at t=12.09s while dialogue flows underneath.",
+              "transcript_excerpt": ""
+            }
+          ],
+          "captions": [
+            {
+              "id": "cap_1_1",
+              "start_s": 0.0,
+              "end_s": 2.256,
+              "text": "Most video editors force you to",
+              "emphasis_words": [
+                "editors"
+              ]
+            },
+            {
+              "id": "cap_1_2",
+              "start_s": 2.256,
+              "end_s": 4.512,
+              "text": "scrub timelines for hours. CutMind thinks",
+              "emphasis_words": [
+                "timelines",
+                "CutMind"
+              ]
+            },
+            {
+              "id": "cap_1_3",
+              "start_s": 4.512,
+              "end_s": 6.015,
+              "text": "like a human editor.",
+              "emphasis_words": [
+                "editor"
+              ]
+            },
+            {
+              "id": "cap_2_1",
+              "start_s": 6.015,
+              "end_s": 8.618,
+              "text": "It indexes every shot, trims dead",
+              "emphasis_words": [
+                "indexes"
+              ]
+            },
+            {
+              "id": "cap_2_2",
+              "start_s": 8.618,
+              "end_s": 11.221,
+              "text": "air and retakes, and places matching",
+              "emphasis_words": [
+                "retakes",
+                "places"
+              ]
+            },
+            {
+              "id": "cap_2_3",
+              "start_s": 11.221,
+              "end_s": 12.088,
+              "text": "B-roll automatically.",
+              "emphasis_words": [
+                "B-roll",
+                "automatically"
+              ]
+            },
+            {
+              "id": "cap_3_1",
+              "start_s": 12.088,
+              "end_s": 14.692,
+              "text": "Describe the story you want, inspect",
+              "emphasis_words": [
+                "Describe",
+                "inspect"
+              ]
+            },
+            {
+              "id": "cap_3_2",
+              "start_s": 14.692,
+              "end_s": 17.296,
+              "text": "every decision, and export cleanly in",
+              "emphasis_words": [
+                "decision",
+                "export"
+              ]
+            },
+            {
+              "id": "cap_3_3",
+              "start_s": 17.296,
+              "end_s": 17.731,
+              "text": "seconds.",
+              "emphasis_words": [
+                "seconds"
+              ]
+            }
+          ],
+          "editorial_notes": [
+            "Removed Take 1 stumble and 1.8s dead air; anchored opening on clean Take 2 hook."
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 32,
+        "step_type": "tool_result",
+        "tool_name": "generate_synced_captions",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "result": {
+          "caption_count": 9,
+          "style": "kinetic"
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 33,
+        "step_type": "thought",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "text": "Auditing timeline diagnostics for unmasked jump cuts, B-roll coverage, and runtime alignment."
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 34,
+        "step_type": "tool_call",
+        "tool_name": "inspect_timeline_diagnostics",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "args": {}
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 35,
+        "step_type": "tool_result",
+        "tool_name": "inspect_timeline_diagnostics",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "result": {
+          "diagnostics": {
+            "total_duration_s": 17.731,
+            "raw_duration_s": 38.76,
+            "compression_ratio": 2.19,
+            "v1_clip_count": 3,
+            "v2_broll_count": 2,
+            "broll_coverage_pct": 29.3,
+            "jump_cut_count": 2,
+            "unmasked_jump_cuts": 0,
+            "jl_cut_count": 1,
+            "punch_in_count": 0,
+            "caption_coverage_pct": 100.0,
+            "estimated_wpm": 145.5,
+            "is_valid": true,
+            "warnings": [],
+            "errors": []
+          },
+          "v1_clips": [
+            {
+              "clip_id": "v1_001",
+              "timeline_start_s": 0.0,
+              "duration_s": 6.015,
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "source_in_s": 9.438,
+              "source_out_s": 15.453,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "label": "Hook"
+            },
+            {
+              "clip_id": "v1_002",
+              "timeline_start_s": 6.015,
+              "duration_s": 6.073,
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "source_in_s": 15.703,
+              "source_out_s": 21.776,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.35,
+              "audio_trail_s": 0.0,
+              "label": "Beat 2"
+            },
+            {
+              "clip_id": "v1_003",
+              "timeline_start_s": 12.088,
+              "duration_s": 5.643,
+              "asset_id": "proj_sample_8c5899_asset_01",
+              "source_in_s": 22.026,
+              "source_out_s": 27.669,
+              "zoom_punch": 1.0,
+              "audio_lead_s": 0.0,
+              "audio_trail_s": 0.0,
+              "label": "Payoff & CTA"
+            }
+          ],
+          "v2_clips": [
+            {
+              "clip_id": "v2_004",
+              "timeline_start_s": 5.67,
+              "duration_s": 2.6,
+              "asset_id": "proj_sample_8c5899_asset_03",
+              "label": "B-Roll: metrics"
+            },
+            {
+              "clip_id": "v2_005",
+              "timeline_start_s": 11.74,
+              "duration_s": 2.6,
+              "asset_id": "proj_sample_8c5899_asset_02",
+              "label": "B-Roll: timeline"
+            }
+          ]
+        }
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 36,
+        "step_type": "phase",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:16.899748+00:00",
+        "phase": "rendering_draft"
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 37,
+        "step_type": "phase",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:18.868449+00:00",
+        "phase": "critic_review"
+      },
+      {
+        "run_id": "run_b2d120a2f7",
+        "seq": 38,
+        "step_type": "critic_review",
+        "tool_name": "",
+        "timestamp": "2026-12-18T18:31:19.622268+00:00",
+        "score": 100,
+        "approved": true,
+        "strengths": [
+          "All same-angle A-roll jump cuts are cleanly masked via B-roll or framing punch-in.",
+          "Dynamic visual pacing with 2 B-roll cutaway(s) (29.3% coverage).",
+          "Applied 1 J/L-cut audio lead/trail transition(s).",
+          "Runtime (17.7s) tightly matches creative target (16.0s).",
+          "Synced captions cover 100.0% of dialogue."
+        ],
+        "issues": [],
+        "summary": "Editorial craft audit scored 100/100: 3 A-roll clips, 2 B-roll cutaways (29.3% coverage), 1 J/L-cut(s), 0 unmasked jump cut(s)."
+      }
+    ]
+  }
+}
